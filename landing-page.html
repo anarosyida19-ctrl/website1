@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda — Pemerintah Kabupaten Tuban</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/shared-layout.css">
+  <link rel="stylesheet" href="css/landing-style.css">
+</head>
+<body data-page="beranda">
+
+  <header class="header">
+    <div class="header__inner">
+      <a href="landing-page.html" class="header__logo" aria-label="Situs Resmi Pemerintah Kabupaten Tuban">
+        <div class="logo">
+          <img src="images/logo.png" alt="Logo Kabupaten Tuban">
+        </div>
+        <div class="logo-teks">
+          <strong>SITUS RESMI PEMERINTAH</strong>
+          <span>KABUPATEN TUBAN</span>
+        </div>
+      </a>
+
+      <button type="button" class="header__toggle" aria-expanded="false" aria-controls="headerMenu" aria-label="Buka menu navigasi">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="header__menu" id="headerMenu" aria-label="Menu utama">
+        <a href="landing-page.html" class="active">Beranda</a>
+        <a href="profil-daerah.html">Profil Daerah</a>
+        <a href="layanan-publik.html">Layanan Publik</a>
+        <a href="berita.html">Publikasi &amp; Berita</a>
+        <a href="ppid.html">PPID &amp; Aduan</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Selamat Datang di Bumi Wali,<br>Melayani Lebih Dekat &amp; Terbuka.</h1>
+      <p class="hero__sub">
+        Portal terintegrasi pelayanan kependudukan, transparansi anggaran, pasar
+        pangan, dan informasi pembangunan daerah Kabupaten Tuban.
+      </p>
+
+      <form class="pencarian" id="heroSearchForm" role="search">
+        <input type="text" id="heroSearchInput" placeholder="Cari layanan kependudukan, info dinas, berita, atau dokumen regulasi daerah..." aria-label="Cari di portal Kabupaten Tuban">
+        <button type="submit">Cari</button>
+      </form>
+
+      <div class="search-results-box" id="heroSearchResults" aria-live="polite"></div>
+
+      <div class="pencarian-cepat">
+        <span>Pencarian cepat:</span>
+        <a href="layanan-publik.html?q=KTP%20Digital" data-quick-query="KTP Digital">KTP Digital</a>
+        <a href="layanan-publik.html?q=RSUD" data-quick-query="RSUD">RSUD</a>
+        <a href="layanan-publik.html?q=Perizinan%20Usaha" data-quick-query="Perizinan Usaha">Perizinan Usaha</a>
+        <a href="layanan-publik.html?q=Harga%20Bahan%20Pokok" data-quick-query="Harga Bahan Pokok">Harga Bahan Pokok</a>
+      </div>
+    </section>
+
+    <section class="layanan">
+      <h2>Layanan Unggulan Daerah</h2>
+      <p class="layanan__sub">Akses cepat portal sektoral, instansi, dan administrasi publik warga Tuban.</p>
+
+      <div class="layanan__grid">
+        <a href="https://tubankab.go.id/page/instansi" class="kartu-layanan" target="_blank" rel="noopener noreferrer">
+          <div class="kartu-layanan__ikon">
+            <img src="images/image.png" alt="Dinas dan OPD">
+          </div>
+          <strong>Dinas dan OPD</strong>
+          <span>Lembaga Perangkat Daerah Tuban</span>
+        </a>
+
+        <a href="https://tubankab.go.id/page/kecamatan" class="kartu-layanan" target="_blank" rel="noopener noreferrer">
+          <div class="kartu-layanan__ikon">
+            <img src="images/image copy.png" alt="20 Kecamatan">
+          </div>
+          <strong>20 Kecamatan</strong>
+          <span>Kecamatan &amp; Kelurahan</span>
+        </a>
+
+        <a href="https://tubankab.go.id/page/puskesmas" class="kartu-layanan" target="_blank" rel="noopener noreferrer">
+          <div class="kartu-layanan__ikon">
+            <img src="images/image copy 2.png" alt="Puskesmas">
+          </div>
+          <strong>Puskesmas</strong>
+          <span>Fasilitas Kesehatan Tuban</span>
+        </a>
+
+        <a href="https://desadigital.tubankab.go.id/" class="kartu-layanan" target="_blank" rel="noopener noreferrer">
+          <div class="kartu-layanan__ikon">
+            <img src="images/image copy 3.png" alt="Desa Digital">
+          </div>
+          <strong>Desa Digital</strong>
+          <span>Sistem Administrasi 311 Desa</span>
+        </a>
+
+        <a href="https://jdih.tubankab.go.id/home" class="kartu-layanan" target="_blank" rel="noopener noreferrer">
+          <div class="kartu-layanan__ikon">
+            <img src="images/image copy 4.png" alt="JDIH Hukum">
+          </div>
+          <strong>JDIH Hukum</strong>
+          <span>Produk Hukum Tuban</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="data-publik">
+      <div class="data-grid">
+        <article class="kartu-data">
+          <div class="kartu-data__kepala">
+            <div>
+              <h3>Harga Pangan Siskaperbapo</h3>
+              <small>Rata-rata Harian Pasar Tuban &amp; Pasar Baru</small>
+            </div>
+            <span class="label label--hijau">Update hari ini</span>
+          </div>
+          <p class="kartu-data__ket">
+            Monitoring statistik harga komoditas pokok pangan harian oleh Dinas Koperasi,
+            UMKM dan Perdagangan Kabupaten Tuban.
+          </p>
+
+          <div class="kartu-data__angka">
+            <div class="angka">
+              <small>Beras Medium /kg</small>
+              <strong>Rp 14.800</strong>
+              <span>Stabil</span>
+            </div>
+            <div class="angka">
+              <small>Cabai Rawit Merah /kg</small>
+              <strong>Rp 38.500</strong>
+              <span>Naik Rp 1.200</span>
+            </div>
+            <div class="angka">
+              <small>Minyak Goreng Curah /L</small>
+              <strong>Rp 15.500</strong>
+              <span>Stabil</span>
+            </div>
+          </div>
+
+          <a href="https://siskaperbapo.jatimprov.go.id/" class="tombol" target="_blank" rel="noopener noreferrer">Lihat Lebih Lengkap</a>
+        </article>
+
+        <article class="kartu-data">
+          <div class="kartu-data__kepala">
+            <div>
+              <h3>Transparansi Anggaran &amp; Kinerja</h3>
+              <small>Ikhtisar APBD Kab. Tuban TA 2025/2026</small>
+            </div>
+            <span class="label label--biru">Opini BPK / WTP</span>
+          </div>
+          <p class="kartu-data__ket">
+            Publikasi terbuka ringkasan postur pendapatan, belanja pembangunan, serta
+            realisasi APBD oleh BPKPAD Kabupaten Tuban.
+          </p>
+
+          <div class="kartu-data__angka">
+            <div class="angka">
+              <small>Pendapatan Daerah (Target)</small>
+              <strong>Rp 2,84 Triliun</strong>
+            </div>
+            <div class="angka">
+              <small>Belanja Daerah (Pembangunan)</small>
+              <strong>Rp 2,98 Triliun</strong>
+            </div>
+          </div>
+
+          <a href="https://tubankab.go.id/files/Transparansi%20Anggaran/Tahun%202026/informasi-perda-tentang-apbd-tahun-2026.pdf" class="tombol" target="_blank" rel="noopener noreferrer">Portal APBD</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="warta">
+      <h2>Warta Bumi Wali</h2>
+      <p class="warta__sub">Kabar pembangunan, pemerintahan, dan geliat warga Kabupaten Tuban</p>
+
+      <div class="warta__grid">
+        <div class="warta__kiri">
+          <div class="tab-berita" role="tablist" aria-label="Kategori berita beranda">
+            <button type="button" class="tab aktif" data-warta-tab="semua" role="tab" aria-selected="true">Semua Berita</button>
+            <button type="button" class="tab" data-warta-tab="bupati" role="tab" aria-selected="false">Kegiatan Bupati</button>
+            <button type="button" class="tab" data-warta-tab="pariwisata" role="tab" aria-selected="false">Pariwisata</button>
+            <button type="button" class="tab" data-warta-tab="ekonomi" role="tab" aria-selected="false">Ekonomi</button>
+          </div>
+
+          <div id="wartaContent">
+            <article class="berita-utama" data-article-id="home-1">
+              <div class="foto-berita">
+                <img src="images/image copy 7.png" alt="Gubernur Jatim Tekankan Sinergi TPID dan TP2DD">
+              </div>
+              <h3>Gubernur Jatim Tekankan Sinergi TPID dan TP2DD, Bupati Tuban Siap Perkuat Pengendalian Inflasi dan Digitalisasi Daerah</h3>
+              <p>Tubankab - Pelaksanaan agenda High Level Meeting Tim Pengendalian Inflasi Daerah (TPID) dan Tim Percepatan dan Perluasan Digitalisasi Daerah (TP2DD) se-Jawa Timur.</p>
+            </article>
+
+            <div class="berita-kecil-grid">
+              <article class="berita-kecil" data-article-id="home-2">
+                <div class="foto-berita-kecil">
+                  <img src="images/image copy 5.png" alt="Kolaborasi Lintas Lembaga, Tuban Wujudkan Pangan Aman dan Bermutu">
+                </div>
+                <h4>Kolaborasi Lintas Lembaga, Tuban Wujudkan Pangan Aman dan Bermutu</h4>
+                <p>Pangan yang aman dan bermutu menjadi prioritas dalam menjaga kesehatan masyarakat.</p>
+              </article>
+
+              <article class="berita-kecil" data-article-id="home-3">
+                <div class="foto-berita-kecil">
+                  <img src="images/image copy 6.png" alt="56 Tim dari Sejumlah Daerah Ramaikan Piala PWI Tuban Esport Season III">
+                </div>
+                <h4>56 Tim dari Sejumlah Daerah Ramaikan Piala PWI Tuban Esport Season III</h4>
+                <p>Ajang pertandingan esport kembali digelar oleh PWI Tuban untuk komunitas gamer.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-row">
+          <section class="info-card">
+            <h3 class="info-card__title">Kegiatan Pimpinan Daerah (Mas Lindra &amp; Wabup)</h3>
+
+            <article class="kg-item">
+              <div class="kg-date">
+                <span>17</span>
+                <span>SEP</span>
+              </div>
+              <div class="kg-body">
+                <p class="kg-meta">17 September 2026 • 14:48 WIB • Gedung Korpri Tuban</p>
+                <h4 class="kg-heading">Setetes Darah untuk Sesama: Wabup Tuban Apresiasi Kesetiaan Para Pendonor PMI Aktif</h4>
+                <p class="kg-desc">Pemberian piagam penghargaan bagi 120 relawan donor darah sukarela yang telah mencapai 50 dan 75 kali donor di Kabupaten Tuban.</p>
+              </div>
+            </article>
+          </section>
+        </div>
+
+        <aside class="warta__kanan">
+          <div class="kotak">
+            <h4>Agenda Daerah</h4>
+            <div class="agenda">
+              <div class="agenda__tgl"><b>02</b><span>Okt</span></div>
+              <div>
+                <strong>SeduluRun di GOR Rangga Jaya Anoraga</strong>
+                <p>Lari malam kebersamaan komunitas pemuda dan masyarakat umum Tuban menyambut Hari Santri.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="kotak">
+            <h4>Pengumuman Resmi</h4>
+            <div class="pengumuman" data-announcement="pdam" role="button" tabindex="0">
+              <strong>Hasil Akhir Seleksi</strong>
+              <p>Pengumuman Calon Direktur PDAM Tirta Lestari Kab. Tuban</p>
+            </div>
+            <div class="pengumuman" data-announcement="perseroda" role="button" tabindex="0">
+              <strong>Perseroda Daerah</strong>
+              <p>Hasil Seleksi Calon Komisaris &amp; Direktur PT Ronggolawe Sukses Mandiri</p>
+            </div>
+          </div>
+
+          <div class="banner-majalah">
+            <strong>MAJALAH AKBAR DIGITAL KABUPATEN TUBAN</strong>
+            <p>Kupas tuntas capaian transformasi infrastruktur pedesaan dan gerakan UMKM batik tulis Gedog khas Tuban.</p>
+            <a href="https://tubankab.go.id/majalahdigital/" class="tombol tombol--putih" target="_blank" rel="noopener noreferrer">Baca Gratis Online</a>
+          </div>
+
+          <div class="populer popular-news">
+            <h2 class="popular-news__title">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <rect x="2" y="14" width="4" height="8" rx="1"/>
+                <rect x="8" y="10" width="4" height="12" rx="1"/>
+                <rect x="14" y="14" width="4" height="8" rx="1"/>
+                <rect x="20" y="8" width="3" height="14" rx="1"/>
+                <path d="M3 8l5-4 4 3 7-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              Berita Terpopuler
+            </h2>
+
+            <ol class="popular-news__list">
+              <li class="popular-news__item">
+                <span class="popular-news__rank"></span>
+                <div>
+                  <h3 class="popular-news__headline">
+                    <a href="#" data-article-id="pop-1">Dari Teras Rumah, Warga Karang Kembangkan Kampung Kuliner Gerakkan Ekonomi</a>
+                  </h3>
+                  <p class="popular-news__views">1.420 Pembaca</p>
+                </div>
+              </li>
+
+              <li class="popular-news__item">
+                <span class="popular-news__rank"></span>
+                <div>
+                  <h3 class="popular-news__headline">
+                    <a href="#" data-article-id="pop-2">Integrasi Identitas Kependudukan Digital (IKD) Capai Target 82% di 20 Kecamatan</a>
+                  </h3>
+                  <p class="popular-news__views">1.185 Pembaca</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="galeri">
+      <div class="galeri__kepala">
+        <div>
+          <h2>Dokumentasi &amp; Galeri Bumi Wali</h2>
+          <p class="galeri__sub">Kilas ragam pesona alam, kebudayaan luhur, dan pesta rakyat Bumi Wali</p>
+        </div>
+        <div class="toggle" role="tablist" aria-label="Jenis galeri">
+          <button type="button" class="toggle__btn aktif" data-gallery-mode="foto" role="tab" aria-selected="true">Galeri Foto</button>
+          <button type="button" class="toggle__btn" data-gallery-mode="video" role="tab" aria-selected="false">Galeri Video</button>
+        </div>
+      </div>
+
+      <div class="galeri__grid" id="galeriGrid">
+        <article class="kartu-galeri" data-gallery-idx="0">
+          <div class="foto-placeholder">
+            <img src="images/image copy 8.png" alt="Pawai Kreasi Budaya Ronggolawe">
+          </div>
+          <small>14 November 2025</small>
+          <strong>Pawai Kreasi Budaya Ronggolawe</strong>
+        </article>
+
+        <article class="kartu-galeri" data-gallery-idx="1">
+          <div class="foto-placeholder">
+            <img src="images/image copy 9.png" alt="Tuban Fair 2025">
+          </div>
+          <small>11 November 2025</small>
+          <strong>Tuban Fair 2025</strong>
+        </article>
+
+        <article class="kartu-galeri" data-gallery-idx="2">
+          <div class="foto-placeholder">
+            <img src="images/image copy 10.png" alt="Hari Jadi 732 Kabupaten Tuban">
+          </div>
+          <small>13 November 2025</small>
+          <strong>Hari Jadi 732 Kabupaten Tuban</strong>
+        </article>
+
+        <article class="kartu-galeri" data-gallery-idx="3">
+          <div class="foto-placeholder">
+            <img src="images/image copy 11.png" alt="Peringatan Hari Pahlawan 2025">
+          </div>
+          <small>9 November 2025</small>
+          <strong>Peringatan Hari Pahlawan 2025</strong>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__grid">
+      <div class="footer__kolom">
+        <div class="footer__logo">
+          <div class="logo">
+            <img src="images/logo.png" alt="Logo Kabupaten Tuban">
+          </div>
+          <strong>SITUS RESMI PEMERINTAH<br>KABUPATEN TUBAN</strong>
+        </div>
+      </div>
+
+      <div class="footer__kolom">
+        <h5>Alamat &amp; Kontak Resmi</h5>
+        <p>Jl. Kartini No. 2, Kec. Tuban, Kabupaten Tuban, Jawa Timur</p>
+        <p>(0356) 321020</p>
+        <p>diskominfo@tubankab.go.id</p>
+        <p>Call Center: 112 (Bebas Pulsa 24 Jam)</p>
+      </div>
+
+      <div class="footer__kolom">
+        <h5>Kanal Layanan Terpadu</h5>
+        <a href="layanan-publik.html">Layanan Kependudukan</a>
+        <a href="https://mpp.tubankab.go.id/" target="_blank" rel="noopener noreferrer">Mal Pelayanan Publik (MPP)</a>
+        <a href="layanan-publik.html?q=PBB">Pajak Daerah &amp; PBB</a>
+        <a href="https://siskaperbapo.jatimprov.go.id/" target="_blank" rel="noopener noreferrer">Siskaperbapo/Harga Komoditas</a>
+        <a href="https://www.lapor.go.id/" target="_blank" rel="noopener noreferrer">SP4N-LAPOR! Aduan Warga</a>
+      </div>
+
+      <div class="footer__kolom">
+        <h5>Transparansi &amp; Dokumen</h5>
+        <a href="ppid.html">PPID Kabupaten Tuban</a>
+        <a href="ppid.html?kat=pengadaan">LPSE Pengadaan Barang &amp; Jasa</a>
+        <a href="https://jdih.tubankab.go.id/home" target="_blank" rel="noopener noreferrer">JDIH Produk Hukum Daerah</a>
+        <a href="ppid.html?kat=keuangan">OpenData Kabupaten Tuban</a>
+        <a href="ppid.html?kat=kinerja">Rencana Kerja Pemerintah</a>
+      </div>
+    </div>
+
+    <p class="footer__hak">© 2026 Pemerintah Kabupaten Tuban. Dikelola oleh Dinas Komunikasi, Informatika dan Persandian.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Publikasi &amp; Berita — Pemerintah Kabupaten Tuban</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/shared-layout.css">
+  <link rel="stylesheet" href="css/berita-style.css">
+</head>
+<body data-page="berita">
+
+  <header class="header">
+    <div class="header__inner">
+      <a href="landing-page.html" class="header__logo" aria-label="Situs Resmi Pemerintah Kabupaten Tuban">
+        <div class="logo">
+          <img src="images/logo.png" alt="Logo Kabupaten Tuban">
+        </div>
+        <div class="logo-teks">
+          <strong>SITUS RESMI PEMERINTAH</strong>
+          <span>KABUPATEN TUBAN</span>
+        </div>
+      </a>
+
+      <button type="button" class="header__toggle" aria-expanded="false" aria-controls="headerMenu" aria-label="Buka menu navigasi">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="header__menu" id="headerMenu" aria-label="Menu utama">
+        <a href="landing-page.html">Beranda</a>
+        <a href="profil-daerah.html">Profil Daerah</a>
+        <a href="layanan-publik.html">Layanan Publik</a>
+        <a href="berita.html" class="active">Publikasi &amp; Berita</a>
+        <a href="ppid.html">PPID &amp; Aduan</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <section class="hero">
+      <h1 class="hero-title">Berita &amp; Pengumuman Resmi</h1>
+      <p class="hero-subtitle">Rilis pers resmi, kabar pembangunan daerah, kegiatan pimpinan, serta surat keputusan dan pengumuman publik Pemerintah Kabupaten Tuban.</p>
+
+      <div class="search-container news-search" role="search">
+        <div class="search-input-group">
+          <i class="fa-solid fa-magnifying-glass search-icon" aria-hidden="true"></i>
+          <input type="text" id="newsSearchInput" placeholder="Cari rilis berita, agenda, atau pengumuman..." class="search-input" aria-label="Cari berita">
+        </div>
+
+        <div class="search-filters">
+          <select id="newsMonthFilter" class="filter-select white-dropdown" aria-label="Filter bulan">
+            <option value="all">Semua Bulan</option>
+            <option value="November">November</option>
+            <option value="Oktober">Oktober</option>
+            <option value="September">September</option>
+          </select>
+          <select id="newsYearFilter" class="filter-select blue-dropdown" aria-label="Filter tahun">
+            <option value="all">Semua Tahun</option>
+            <option value="2026">2026</option>
+            <option value="2025">2025</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <section class="news-tabs">
+      <div class="pill-tabs" id="newsCategoryTabs" role="tablist" aria-label="Kategori berita">
+        <button type="button" class="pill-btn active" data-news-cat="all" role="tab" aria-selected="true">Semua Berita</button>
+        <button type="button" class="pill-btn" data-news-cat="pemerintahan" role="tab" aria-selected="false">Pemerintahan &amp; Bupati</button>
+        <button type="button" class="pill-btn" data-news-cat="pembangunan" role="tab" aria-selected="false">Layanan &amp; Pembangunan</button>
+        <button type="button" class="pill-btn" data-news-cat="pengumuman" role="tab" aria-selected="false">Pengumuman &amp; SK</button>
+      </div>
+    </section>
+
+    <section class="announcement-section">
+      <div class="announcement-banner">
+        <div class="announcement-left">
+          <div class="megaphone-icon">
+            <i class="fa-solid fa-bullhorn"></i>
+          </div>
+          <div class="announcement-text">
+            <span class="badge">Pengumuman</span>
+            <h4>Penetapan Zona Bebas Kendaraan Bermotor (Car Free Day) Alun-Alun Tuban Periode Q4</h4>
+          </div>
+        </div>
+        <a href="#" class="btn-download" id="downloadAnnouncementBtn">Unduh Dokumen <i class="fa-solid fa-download"></i></a>
+      </div>
+    </section>
+
+    <section class="news-list" id="newsList" aria-live="polite"></section>
+
+    <div class="pagination-container pagination-news" id="newsPagination">
+      <span class="pagination-info" id="newsPaginationInfo">Menampilkan berita</span>
+      <div class="pagination-numbers" id="newsPaginationNumbers"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__grid">
+      <div class="footer__kolom">
+        <div class="footer__logo">
+          <div class="logo">
+            <img src="images/logo.png" alt="Logo Kabupaten Tuban">
+          </div>
+          <strong>SITUS RESMI PEMERINTAH<br>KABUPATEN TUBAN</strong>
+        </div>
+      </div>
+
+      <div class="footer__kolom">
+        <h5>Alamat &amp; Kontak Resmi</h5>
+        <p>Jl. Kartini No. 2, Kec. Tuban, Kabupaten Tuban, Jawa Timur</p>
+        <p>(0356) 321020</p>
+        <p>diskominfo@tubankab.go.id</p>
+        <p>Call Center: 112 (Bebas Pulsa 24 Jam)</p>
+      </div>
+
+      <div class="footer__kolom">
+        <h5>Kanal Layanan Terpadu</h5>
+        <a href="layanan-publik.html">Layanan Kependudukan</a>
+        <a href="https://mpp.tubankab.go.id/" target="_blank" rel="noopener noreferrer">Mal Pelayanan Publik (MPP)</a>
+        <a href="layanan-publik.html?q=PBB">Pajak Daerah &amp; PBB</a>
+        <a href="https://siskaperbapo.jatimprov.go.id/" target="_blank" rel="noopener noreferrer">Siskaperbapo/Harga Komoditas</a>
+        <a href="https://www.lapor.go.id/" target="_blank" rel="noopener noreferrer">SP4N-LAPOR! Aduan Warga</a>
+      </div>
+
+      <div class="footer__kolom">
+        <h5>Transparansi &amp; Dokumen</h5>
+        <a href="ppid.html">PPID Kabupaten Tuban</a>
+        <a href="ppid.html?kat=pengadaan">LPSE Pengadaan Barang &amp; Jasa</a>
+        <a href="https://jdih.tubankab.go.id/home" target="_blank" rel="noopener noreferrer">JDIH Produk Hukum Daerah</a>
+        <a href="ppid.html?kat=keuangan">OpenData Kabupaten Tuban</a>
+        <a href="ppid.html?kat=kinerja">Rencana Kerja Pemerintah</a>
+      </div>
+    </div>
+
+    <p class="footer__hak">© 2026 Pemerintah Kabupaten Tuban. Dikelola oleh Dinas Komunikasi, Informatika dan Persandian.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

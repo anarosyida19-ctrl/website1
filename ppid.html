@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PPID &amp; Aduan — Pemerintah Kabupaten Tuban</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/shared-layout.css">
+  <link rel="stylesheet" href="css/ppid-style.css">
+</head>
+<body id="top" data-page="ppid">
+
+  <header class="header">
+    <div class="header__inner">
+      <a href="landing-page.html" class="header__logo" aria-label="Situs Resmi Pemerintah Kabupaten Tuban">
+        <div class="logo">
+          <img src="images/logo.png" alt="Logo Kabupaten Tuban">
+        </div>
+        <div class="logo-teks">
+          <strong>SITUS RESMI PEMERINTAH</strong>
+          <span>KABUPATEN TUBAN</span>
+        </div>
+      </a>
+
+      <button type="button" class="header__toggle" aria-expanded="false" aria-controls="headerMenu" aria-label="Buka menu navigasi">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="header__menu" id="headerMenu" aria-label="Menu utama">
+        <a href="landing-page.html">Beranda</a>
+        <a href="profil-daerah.html">Profil Daerah</a>
+        <a href="layanan-publik.html">Layanan Publik</a>
+        <a href="berita.html">Publikasi &amp; Berita</a>
+        <a href="ppid.html" class="active">PPID &amp; Aduan</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-wrapper">
+    <section class="hero" aria-labelledby="heroTitle">
+      <h1 class="hero__title" id="heroTitle">
+        Dasbor Utama Layanan &amp;<br>Pusat Transparansi.
+      </h1>
+      <p class="hero__subtitle">
+        Akses cepat dokumen keterbukaan informasi, status kepatuhan publik, pengajuan instan,
+        dan pelacakan tiket mandiri Pemkab Tuban.
+      </p>
+
+      <form class="search-bar" id="ppidSearchForm" role="search">
+        <div class="search-bar__input-wrap">
+          <span class="search-bar__icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </span>
+          <input
+            type="text"
+            id="ppidSearchInput"
+            class="search-bar__input"
+            placeholder="Cari langsung dokumen: LKJIP, RKA-APBD, SK Bupati, Perda, SOP Layanan..."
+            aria-label="Cari dokumen publik"
+          >
+        </div>
+
+        <select id="ppidCategorySelect" class="search-bar__select" aria-label="Pilih Kategori Dokumen">
+          <option value="all">Semua Kategori</option>
+          <option value="keuangan">Keuangan APBD</option>
+          <option value="regulasi">Regulasi/Perda</option>
+          <option value="pengadaan">Pengadaan &amp; LPSE</option>
+          <option value="kinerja">Laporan Kinerja</option>
+        </select>
+
+        <button type="submit" class="search-bar__btn">Filter</button>
+      </form>
+    </section>
+
+    <section class="docs-section" id="dokumen-populer" aria-labelledby="docsHeading">
+      <h2 class="section-heading" id="docsHeading">Dokumen Populer &amp; Transparansi Anggaran</h2>
+
+      <div class="category-pills" id="ppidCategoryPills" role="tablist" aria-label="Kategori dokumen PPID">
+        <button type="button" class="pill-btn active" data-ppid-cat="all" role="tab" aria-selected="true">Semua</button>
+        <button type="button" class="pill-btn" data-ppid-cat="keuangan" role="tab" aria-selected="false">Keuangan APBD</button>
+        <button type="button" class="pill-btn" data-ppid-cat="regulasi" role="tab" aria-selected="false">Regulasi/Perda</button>
+        <button type="button" class="pill-btn" data-ppid-cat="pengadaan" role="tab" aria-selected="false">Pengadaan &amp; LPSE</button>
+        <button type="button" class="pill-btn" data-ppid-cat="kinerja" role="tab" aria-selected="false">Laporan Kinerja</button>
+      </div>
+
+      <div class="dashboard-grid">
+        <div>
+          <div class="doc-list" id="ppidDocList" aria-live="polite"></div>
+
+          <div class="pagination-bar" id="ppidPagination">
+            <span class="pagination-bar__info" id="ppidPaginationInfo">Menampilkan dokumen</span>
+            <div class="pagination-bar__pages" id="ppidPaginationPages"></div>
+          </div>
+        </div>
+
+        <aside class="stats-card" aria-label="Statistik Dokumen Publik">
+          <div class="stat-box stat-box--full">
+            <div class="stat-box__label-top">Total Dokumen Publik</div>
+            <div class="stat-box__value">1.482</div>
+            <div class="stat-box__sub">Dokumen Tersedia</div>
+          </div>
+
+          <div class="stat-grid-2">
+            <div class="stat-box">
+              <div class="stat-box__value">04</div>
+              <div class="stat-box__sub">Kategori dokumen</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-box__value" id="ppidTotalDownloads">856</div>
+              <div class="stat-box__sub">Total unduhan</div>
+            </div>
+          </div>
+
+          <div class="stats-block-title">Distribusi Dokumen</div>
+          <div class="donut-row">
+            <div class="donut-wrap">
+              <svg class="donut-svg" viewBox="0 0 100 100" aria-label="Grafik distribusi dokumen">
+                <circle class="donut-segment" cx="50" cy="50" r="36" stroke="#0a5c8a" stroke-dasharray="79.17 226.19" stroke-dashoffset="0"></circle>
+                <circle class="donut-segment" cx="50" cy="50" r="36" stroke="#a8bfdc" stroke-dasharray="45.24 226.19" stroke-dashoffset="-79.17"></circle>
+                <circle class="donut-segment" cx="50" cy="50" r="36" stroke="#d6e2f0" stroke-dasharray="33.93 226.19" stroke-dashoffset="-124.41"></circle>
+                <circle class="donut-segment" cx="50" cy="50" r="36" stroke="#0f75aa" stroke-dasharray="67.85 226.19" stroke-dashoffset="-158.34"></circle>
+              </svg>
+              <div class="donut-center">
+                <span class="donut-center__pct">100%</span>
+                <span class="donut-center__lbl">Kategori</span>
+              </div>
+            </div>
+
+            <ul class="donut-legend">
+              <li class="donut-legend__item">
+                <span class="donut-legend__dot" style="background: #0a5c8a;"></span>
+                <span>Keuangan APBD</span>
+              </li>
+              <li class="donut-legend__item">
+                <span class="donut-legend__dot" style="background: #a8bfdc;"></span>
+                <span>Regulasi / Perda</span>
+              </li>
+              <li class="donut-legend__item">
+                <span class="donut-legend__dot" style="background: #d6e2f0;"></span>
+                <span>Pengadaan</span>
+              </li>
+              <li class="donut-legend__item">
+                <span class="donut-legend__dot" style="background: #0f75aa;"></span>
+                <span>Laporan Kinerja</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="stats-block-title">Dokumen Berdasarkan Tahun</div>
+          <div class="year-bars">
+            <div class="year-bar-item">
+              <div class="year-bar-item__head">
+                <span>2026</span>
+                <span>85%</span>
+              </div>
+              <div class="year-bar-track">
+                <div class="year-bar-fill" style="width: 85%;"></div>
+              </div>
+            </div>
+
+            <div class="year-bar-item">
+              <div class="year-bar-item__head">
+                <span>2025</span>
+                <span>78%</span>
+              </div>
+              <div class="year-bar-track">
+                <div class="year-bar-fill" style="width: 78%;"></div>
+              </div>
+            </div>
+
+            <div class="year-bar-item">
+              <div class="year-bar-item__head">
+                <span>2024</span>
+                <span>66%</span>
+              </div>
+              <div class="year-bar-track">
+                <div class="year-bar-fill" style="width: 66%;"></div>
+              </div>
+            </div>
+
+            <div class="year-bar-item">
+              <div class="year-bar-item__head">
+                <span>2023</span>
+                <span>74%</span>
+              </div>
+              <div class="year-bar-track">
+                <div class="year-bar-fill" style="width: 74%;"></div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="flow-section" id="alur-permohonan" aria-labelledby="flowHeading">
+      <h2 class="section-heading section-heading--dark" id="flowHeading">
+        Alur 4 Tahap Permohonan Informasi Publik
+      </h2>
+
+      <div class="flow-grid">
+        <article class="flow-card">
+          <div class="flow-card__num">01</div>
+          <h3 class="flow-card__title">Pengajuan Permohonan</h3>
+          <p class="flow-card__desc">
+            Warga mengisi formulir online atau tatap muka di Desk PPID Diskominfo SP.
+          </p>
+        </article>
+
+        <article class="flow-card">
+          <div class="flow-card__num">02</div>
+          <h3 class="flow-card__title">Verifikasi &amp; Klasifikasi</h3>
+          <p class="flow-card__desc">
+            Petugas memverifikasi NIK dan menguji ada tidaknya batasan rahasia negara.
+          </p>
+        </article>
+
+        <article class="flow-card">
+          <div class="flow-card__num">03</div>
+          <h3 class="flow-card__title">Koordinasi &amp; Telaah</h3>
+          <p class="flow-card__desc">
+            Koordinasi ke OPD teknis terkait penyediaan dokumen resmi atau salinan.
+          </p>
+        </article>
+
+        <article class="flow-card">
+          <div class="flow-card__num">04</div>
+          <h3 class="flow-card__title">Penyerahan &amp; Dokumen</h3>
+          <p class="flow-card__desc">
+            Dokumen diserahkan melalui download atau hardcopy dengan hak banding.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__grid">
+      <div class="footer__kolom">
+        <div class="footer__logo">
+          <div class="logo">
+            <img src="images/logo.png" alt="Logo Kabupaten Tuban">
+          </div>
+          <strong>SITUS RESMI PEMERINTAH<br>KABUPATEN TUBAN</strong>
+        </div>
+      </div>
+
+      <div class="footer__kolom">
+        <h5>Alamat &amp; Kontak Resmi</h5>
+        <p>Jl. Kartini No. 2, Kec. Tuban, Kabupaten Tuban, Jawa Timur</p>
+        <p>(0356) 321020</p>
+        <p>diskominfo@tubankab.go.id</p>
+        <p>Call Center: 112 (Bebas Pulsa 24 Jam)</p>
+      </div>
+
+      <div class="footer__kolom">
+        <h5>Kanal Layanan Terpadu</h5>
+        <a href="layanan-publik.html">Layanan Kependudukan</a>
+        <a href="https://mpp.tubankab.go.id/" target="_blank" rel="noopener noreferrer">Mal Pelayanan Publik (MPP)</a>
+        <a href="layanan-publik.html?q=PBB">Pajak Daerah &amp; PBB</a>
+        <a href="https://siskaperbapo.jatimprov.go.id/" target="_blank" rel="noopener noreferrer">Siskaperbapo/Harga Komoditas</a>
+        <a href="https://www.lapor.go.id/" target="_blank" rel="noopener noreferrer">SP4N-LAPOR! Aduan Warga</a>
+      </div>
+
+      <div class="footer__kolom">
+        <h5>Transparansi &amp; Dokumen</h5>
+        <a href="ppid.html">PPID Kabupaten Tuban</a>
+        <a href="ppid.html?kat=pengadaan">LPSE Pengadaan Barang &amp; Jasa</a>
+        <a href="https://jdih.tubankab.go.id/home" target="_blank" rel="noopener noreferrer">JDIH Produk Hukum Daerah</a>
+        <a href="ppid.html?kat=keuangan">OpenData Kabupaten Tuban</a>
+        <a href="ppid.html?kat=kinerja">Rencana Kerja Pemerintah</a>
+      </div>
+    </div>
+
+    <p class="footer__hak">© 2026 Pemerintah Kabupaten Tuban. Dikelola oleh Dinas Komunikasi, Informatika dan Persandian.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,636 @@
+/* ==========================================================================
+   PROFIL DAERAH STYLES
+   Header, Footer, Font, & Reset dikelola oleh css/shared-layout.css
+   ========================================================================== */
+
+:root {
+  --slate-900: #0a2a3d;
+  --slate-700: #11476b;
+  --slate-500: #4d6578;
+  --blue-700: #00508a;
+  --blue-500: #0a6aa8;
+  --blue-300: #adc3e0;
+  --blue-100: #eef2fc;
+  --green-700: #0b7a52;
+  --green-600: #1b8b61;
+  --text: #1a2a36;
+  --muted: #4b5563;
+  --white: #ffffff;
+  --radius: 12px;
+}
+
+body.page-profil {
+  background: #ffffff;
+  color: var(--text);
+}
+
+.wrap {
+  width: 100%;
+  max-width: 1100px;
+  margin-inline: auto;
+  padding-inline: 20px;
+}
+
+.ico {
+  width: 20px;
+  height: 20px;
+  flex: none;
+}
+
+/* ==========================================================================
+   HERO PROFIL DAERAH (SELARAS DENGAN TEMA BERANDA)
+   ========================================================================== */
+.hero {
+  background: linear-gradient(180deg, #11476b 0%, #2b5a7a 100%);
+  color: #ffffff;
+  padding: 56px 0 52px;
+}
+
+.hero-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  gap: 32px;
+  align-items: center;
+}
+
+.hero h1 {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+
+.hero h1 span {
+  color: var(--blue-300);
+}
+
+.hero-sub {
+  margin-top: 14px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #cfdbe4;
+  max-width: 480px;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 44px;
+  padding: 8px 16px;
+  border-radius: 10px;
+  font-size: 13.5px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.chip:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.06);
+}
+
+.chip-dark {
+  background: #1a73c8;
+  color: #ffffff;
+}
+
+.chip-light {
+  background: #dbe8f8;
+  color: #1a2b40;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.stat {
+  background: #ffffff;
+  color: var(--text);
+  border-radius: 10px;
+  padding: 14px 16px;
+  min-height: 136px;
+  min-width: 0;
+  box-shadow: 0 4px 14px rgba(10, 30, 46, 0.14);
+  animation: rise 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.stat:nth-child(2) {
+  animation-delay: 0.08s;
+}
+.stat:nth-child(3) {
+  animation-delay: 0.16s;
+}
+.stat:nth-child(4) {
+  animation-delay: 0.24s;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.stat-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.stat-icon {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  background: var(--blue-300);
+  display: grid;
+  place-items: center;
+  color: #112a3e;
+}
+
+.stat-icon svg {
+  width: 26px;
+  height: 26px;
+}
+
+.stat-label {
+  flex: 1;
+  min-width: 0;
+  font-size: 11px;
+  font-weight: 700;
+  color: #5b6b78;
+  text-align: right;
+  letter-spacing: 0.04em;
+}
+
+.stat-value {
+  font-size: 24px;
+  font-weight: 700;
+  margin-top: 14px;
+  color: #1a2a36;
+  font-variant-numeric: tabular-nums;
+}
+
+.stat-desc {
+  font-size: 12px;
+  color: #5b6b78;
+  margin-top: 2px;
+}
+
+/* ==========================================================================
+   JUDUL & KARTU PIMPINAN
+   ========================================================================== */
+.section-title {
+  background: #ffffff;
+  text-align: center;
+  padding: 32px 20px;
+  box-shadow: 0 2px 6px rgba(10, 30, 46, 0.08);
+  position: relative;
+  z-index: 2;
+}
+
+.section-title h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1a2a36;
+}
+
+.leaders {
+  background: linear-gradient(180deg, #3c5b73 0%, #5e7a8f 100%);
+  padding: 48px 0;
+}
+
+.leaders-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.leader {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 6px 18px rgba(10, 30, 46, 0.14);
+  min-width: 0;
+}
+
+.leader-head {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.photo {
+  width: 96px;
+  flex: none;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #eef2fc;
+}
+
+.photo img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.leader-head > div {
+  min-width: 0;
+}
+
+.badge {
+  display: inline-block;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 12px;
+  padding: 4px 16px;
+  border-radius: 999px;
+  letter-spacing: 0.03em;
+}
+
+.badge-blue {
+  background: var(--blue-700);
+}
+
+.badge-green {
+  background: var(--green-700);
+}
+
+.leader h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-top: 10px;
+  line-height: 1.3;
+  color: #1a2a36;
+}
+
+.info {
+  background: var(--blue-100);
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 13px;
+}
+
+.info > div {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(10, 42, 74, 0.08);
+  align-items: start;
+}
+
+.info > div:last-child {
+  border-bottom: none;
+}
+
+.info dt {
+  font-weight: 600;
+  color: #334155;
+}
+
+.info dd {
+  text-align: right;
+  color: #1a2a36;
+  overflow-wrap: anywhere;
+}
+
+.info .link,
+.info .link a {
+  color: var(--blue-500);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.info .link a:hover {
+  text-decoration: underline;
+}
+
+/* ==========================================================================
+   VISI & 4 PILAR MISI
+   ========================================================================== */
+.policy {
+  padding: 48px 0;
+  text-align: center;
+  background: #ffffff;
+}
+
+.kicker {
+  color: var(--green-600);
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.policy h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1a2a36;
+  margin: 12px 0 26px;
+}
+
+.vision {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  background: var(--blue-700);
+  color: #ffffff;
+  border-radius: 12px;
+  padding: 24px 28px;
+  text-align: left;
+}
+
+.vision-icon {
+  width: 72px;
+  height: 64px;
+  flex: none;
+  border-radius: 8px;
+  background: var(--blue-300);
+  display: grid;
+  place-items: center;
+  color: #1a2b40;
+}
+
+.vision-icon svg {
+  width: 34px;
+  height: 34px;
+}
+
+.vision-label {
+  font-size: 13px;
+  color: #dbe8f8;
+  margin-bottom: 4px;
+}
+
+.vision blockquote {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.pillars {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 28px;
+  text-align: left;
+}
+
+.pillar {
+  display: flex;
+  flex-direction: column;
+  background: #dce7f5;
+  color: #1a2a36;
+  text-decoration: none;
+  border-radius: 10px;
+  padding: 18px 16px;
+  min-height: 150px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.pillar:hover {
+  transform: translateY(-3px);
+  background: #cdddf2;
+  box-shadow: 0 8px 18px rgba(10, 42, 74, 0.16);
+}
+
+.num {
+  font-size: 24px;
+  font-weight: 800;
+  color: #0b5a8a;
+  margin-bottom: 6px;
+}
+
+.pillar-name {
+  font-weight: 700;
+  font-size: 14.5px;
+  line-height: 1.35;
+}
+
+.pillar-link {
+  margin-top: auto;
+  padding-top: 14px;
+  text-align: right;
+  font-weight: 600;
+  font-size: 12.5px;
+  color: #0b5a8a;
+}
+
+/* ==========================================================================
+   PITA PEMISAH & LAMBANG DAERAH
+   ========================================================================== */
+.band {
+  height: 24px;
+  background: #c7d4df;
+}
+
+.band-light {
+  height: 24px;
+  background: #e5edf3;
+}
+
+.identity {
+  padding: 48px 0;
+  background: #ffffff;
+}
+
+.identity-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 28px;
+  align-items: flex-end;
+  margin-bottom: 24px;
+}
+
+.eyebrow {
+  font-size: 12px;
+  font-weight: 700;
+  color: #0b5a8a;
+  letter-spacing: 0.05em;
+  margin-bottom: 4px;
+}
+
+.identity h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1a2a36;
+  line-height: 1.25;
+}
+
+.legal {
+  max-width: 500px;
+  font-size: 13px;
+  color: #4b5563;
+  line-height: 1.55;
+}
+
+.identity-grid {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  gap: 24px;
+  align-items: stretch;
+}
+
+.emblem-box {
+  background: var(--blue-100);
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  min-height: 240px;
+  padding: 20px;
+}
+
+.emblem-box img {
+  width: auto;
+  height: 190px;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.philo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.philo {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  background: var(--blue-100);
+  border-radius: 10px;
+  padding: 18px;
+  min-width: 0;
+}
+
+.philo .ico {
+  margin-top: 2px;
+  color: #0b5a8a;
+}
+
+.philo h3 {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--blue-500);
+}
+
+.philo p {
+  font-size: 13px;
+  color: #334155;
+  margin-top: 6px;
+  line-height: 1.45;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stat {
+    animation: none !important;
+  }
+}
+
+/* ==========================================================================
+   RESPONSIVE PROFIL DAERAH
+   ========================================================================== */
+@media (max-width: 960px) {
+  .hero-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .leaders-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pillars {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .identity-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .identity-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .wrap {
+    padding-inline: 16px;
+  }
+
+  .hero {
+    padding: 36px 0;
+  }
+
+  .hero h1 {
+    font-size: 24px;
+  }
+
+  .vision {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+  }
+
+  .vision blockquote {
+    font-size: 16px;
+  }
+
+  .philo-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .wrap {
+    padding-inline: 14px;
+  }
+
+  .hero {
+    padding: 26px 0;
+  }
+
+  .hero h1 {
+    font-size: 21px;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
+  .leader-head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .info > div {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  .info dd {
+    text-align: left;
+  }
+
+  .pillars {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layanan Publik — Pemerintah Kabupaten Tuban</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/shared-layout.css">
+  <link rel="stylesheet" href="css/layanan-style.css">
+</head>
+<body data-page="layanan">
+
+  <header class="header">
+    <div class="header__inner">
+      <a href="landing-page.html" class="header__logo" aria-label="Situs Resmi Pemerintah Kabupaten Tuban">
+        <div class="logo">
+          <img src="images/logo.png" alt="Logo Kabupaten Tuban">
+        </div>
+        <div class="logo-teks">
+          <strong>SITUS RESMI PEMERINTAH</strong>
+          <span>KABUPATEN TUBAN</span>
+        </div>
+      </a>
+
+      <button type="button" class="header__toggle" aria-expanded="false" aria-controls="headerMenu" aria-label="Buka menu navigasi">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="header__menu" id="headerMenu" aria-label="Menu utama">
+        <a href="landing-page.html">Beranda</a>
+        <a href="profil-daerah.html">Profil Daerah</a>
+        <a href="layanan-publik.html" class="active">Layanan Publik</a>
+        <a href="berita.html">Publikasi &amp; Berita</a>
+        <a href="ppid.html">PPID &amp; Aduan</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <section class="hero">
+      <h1 class="hero-title">Layanan Terpadu Masyarakat <br>Kabupaten Tuban</h1>
+      <p class="hero-subtitle">Akses ratusan layanan publik administrasi, kesehatan, perizinan usaha, hingga bantuan sosial secara transparan, mudah, dan bebas pungli di Bumi Wali.</p>
+
+      <form class="search-container" id="serviceSearchForm" role="search">
+        <i class="fa-solid fa-magnifying-glass search-icon" aria-hidden="true"></i>
+        <input type="text" id="serviceSearchInput" placeholder="Cari langsung: KTP, RSUD, BPJS, PBB, Solar Nelayan, Izin Usaha..." class="search-input" aria-label="Cari layanan publik">
+        <button type="submit" class="search-button">Cari <i class="fa-solid fa-arrow-right"></i></button>
+      </form>
+
+      <div class="quick-search">
+        <span class="quick-label">Pencarian cepat:</span>
+        <a href="#" class="quick-chip" data-quick="KTP Digital">KTP Digital</a>
+        <a href="#" class="quick-chip" data-quick="RSUD">RSUD</a>
+        <a href="#" class="quick-chip" data-quick="Perizinan Usaha">Perizinan Usaha</a>
+        <a href="#" class="quick-chip" data-quick="Harga Bahan Pokok">Harga Bahan Pokok</a>
+      </div>
+    </section>
+
+    <section class="categories-section">
+      <h3 class="section-title">Pilih Berdasarkan Kategori Layanan</h3>
+      <div class="category-tabs" role="tablist" aria-label="Kategori layanan publik">
+        <button type="button" class="tab-btn active" data-category="semua" role="tab" aria-selected="true"><i class="fa-solid fa-layer-group"></i> Semua Layanan</button>
+        <button type="button" class="tab-btn" data-category="kependudukan" role="tab" aria-selected="false"><i class="fa-solid fa-address-card"></i> Kependudukan</button>
+        <button type="button" class="tab-btn" data-category="kesehatan" role="tab" aria-selected="false"><i class="fa-solid fa-stethoscope"></i> Kesehatan</button>
+        <button type="button" class="tab-btn" data-category="pendidikan" role="tab" aria-selected="false"><i class="fa-solid fa-building-columns"></i> Pendidikan</button>
+        <button type="button" class="tab-btn" data-category="ekonomi" role="tab" aria-selected="false"><i class="fa-solid fa-briefcase"></i> Perizinan &amp; Pangan</button>
+        <button type="button" class="tab-btn" data-category="maritim" role="tab" aria-selected="false"><i class="fa-solid fa-anchor"></i> Maritim &amp; Pertanian</button>
+      </div>
+    </section>
+
+    <div class="services-status" id="servicesStatus" aria-live="polite"></div>
+
+    <section class="services-grid" id="servicesGrid"></section>
+
+    <section class="offline-service">
+      <div class="offline-content">
+        <h3>Pelayanan Tatap Muka</h3>
+        <p class="offline-desc">Integrasi 32 loket instansi vertikal, perbankan, dan dinas daerah dalam satu Gedung Mal Pelayanan Publik (MPP) Graha Sandiya Tuban.</p>
+
+        <div class="offline-info-container">
+          <div class="info-box">
+            <div class="info-icon"><i class="fa-regular fa-clock"></i></div>
+            <div class="info-text">
+              <span>Jam Operasional</span>
+              <strong>Senin - Jumat: 08:00 - 15:00 WIB</strong>
+            </div>
+          </div>
+          <div class="info-box">
+            <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="info-text">
+              <span>Lokasi</span>
+              <strong>Jl. Dr. Wahidin Sudirohusodo, Tuban</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="offline-map">
+        <p class="map-title">Denah Area Graha Sandiya</p>
+        <div class="map-placeholder">
+          <iframe src="https://www.google.com/maps/embed?pb=!4v1795497445362!6m8!1m7!1sd4z99qHkSLArdksWWL4wOQ!2m2!1d-6.896086096061481!2d112.0651305972884!3f197.08!4f2.8599999999999994!5f0.5970117501821992" title="Peta Lokasi Graha Sandiya Tuban" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__grid">
+      <div class="footer__kolom">
+        <div class="footer__logo">
+          <div class="logo">
+            <img src="images/logo.png" alt="Logo Kabupaten Tuban">
+          </div>
+          <strong>SITUS RESMI PEMERINTAH<br>KABUPATEN TUBAN</strong>
+        </div>
+      </div>
+
+      <div class="footer__kolom">
+        <h5>Alamat &amp; Kontak Resmi</h5>
+        <p>Jl. Kartini No. 2, Kec. Tuban, Kabupaten Tuban, Jawa Timur</p>
+        <p>(0356) 321020</p>
+        <p>diskominfo@tubankab.go.id</p>
+        <p>Call Center: 112 (Bebas Pulsa 24 Jam)</p>
+      </div>
+
+      <div class="footer__kolom">
+        <h5>Kanal Layanan Terpadu</h5>
+        <a href="layanan-publik.html">Layanan Kependudukan</a>
+        <a href="https://mpp.tubankab.go.id/" target="_blank" rel="noopener noreferrer">Mal Pelayanan Publik (MPP)</a>
+        <a href="layanan-publik.html?q=PBB">Pajak Daerah &amp; PBB</a>
+        <a href="https://siskaperbapo.jatimprov.go.id/" target="_blank" rel="noopener noreferrer">Siskaperbapo/Harga Komoditas</a>
+        <a href="https://www.lapor.go.id/" target="_blank" rel="noopener noreferrer">SP4N-LAPOR! Aduan Warga</a>
+      </div>
+
+      <div class="footer__kolom">
+        <h5>Transparansi &amp; Dokumen</h5>
+        <a href="ppid.html">PPID Kabupaten Tuban</a>
+        <a href="ppid.html?kat=pengadaan">LPSE Pengadaan Barang &amp; Jasa</a>
+        <a href="https://jdih.tubankab.go.id/home" target="_blank" rel="noopener noreferrer">JDIH Produk Hukum Daerah</a>
+        <a href="ppid.html?kat=keuangan">OpenData Kabupaten Tuban</a>
+        <a href="ppid.html?kat=kinerja">Rencana Kerja Pemerintah</a>
+      </div>
+    </div>
+
+    <p class="footer__hak">© 2026 Pemerintah Kabupaten Tuban. Dikelola oleh Dinas Komunikasi, Informatika dan Persandian.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
